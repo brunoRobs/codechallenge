@@ -1,0 +1,9 @@
+* {
+  margin: 0;
+}
+
+#app {
+  display: grid;
+  grid-template-rows: 10vh 80vh 10vh;
+  height: 100vh;
+}
